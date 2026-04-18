@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/LCPP/Labs/LlABA4/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/msys64/mingw64/include/opencv4 -g -o CMakeFiles\\Lab4.dir\\main.cpp.obj -c C:\\LCPP\\Labs\\LlABA4\\main.cpp",
+  "file": "C:/LCPP/Labs/LlABA4/main.cpp",
+  "output": "C:/LCPP/Labs/LlABA4/build/CMakeFiles/Lab4.dir/main.cpp.obj"
+}
+]
